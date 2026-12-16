@@ -1,17 +1,18 @@
 {
   "version": "2026.12",
-  "snapshot_date": "2026-12-15",
-  "expires_at": "2026-12-16",
-  "updated_at": "2026-12-15T22:33:21Z",
+  "snapshot_date": "2026-12-16",
+  "expires_at": "2026-12-17",
+  "updated_at": "2026-12-16T13:54:33Z",
   "feed_source": "MrMWSK Global Verified Knowledge Network",
   "motto": "Using Every Possibility to Serve Humanity",
   "ai_refined_today": false,
-  "ai_daily_summary": "Daily Verified Snapshot (2026-12-15): 4/5 govt portals online, 25 active scholarships (6 closing <45d), +6 live Open Library books & +4 DOAJ journals (old cache cleared).",
+  "ai_daily_summary": "Daily Verified Snapshot (2026-12-16): 5/5 govt portals online, 25 active scholarships (5 closing <45d), +6 live Open Library books & +4 DOAJ journals (old cache cleared).",
   "verified_portals_online": [
     "Study in Japan (MEXT)",
     "Erasmus+ (EU)",
     "Stipendium Hungaricum",
-    "Turkiye Burslari"
+    "Turkiye Burslari",
+    "DAAD Germany"
   ],
   "total_scholarships": 25,
   "total_country_rules": 9,
@@ -210,7 +211,7 @@
       "target_education_levels": "Bachelor's Degree",
       "fields_of_study": "Computer Science,AI,Data Science,Engineering,Robotics,Biotechnology,Architecture,Physics,Mathematics",
       "coverage": "CHF 12,000/semester living & study grant + full tuition fee waiver",
-      "deadline": "2026-12-15",
+      "deadline": "2027-12-15",
       "official_url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
       "source_type": "University Portal"
     },
