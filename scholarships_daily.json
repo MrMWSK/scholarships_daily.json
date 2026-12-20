@@ -1,12 +1,12 @@
 {
   "version": "2026.12",
-  "snapshot_date": "2026-12-19",
-  "expires_at": "2026-12-20",
-  "updated_at": "2026-12-19T08:51:09Z",
+  "snapshot_date": "2026-12-20",
+  "expires_at": "2026-12-21",
+  "updated_at": "2026-12-20T08:57:51Z",
   "feed_source": "MrMWSK Global Verified Knowledge Network",
   "motto": "Using Every Possibility to Serve Humanity",
   "ai_refined_today": false,
-  "ai_daily_summary": "Daily Verified Snapshot (2026-12-19): 4/5 govt portals online, 25 active scholarships (5 closing <45d), +6 live Open Library books & +4 DOAJ journals (old cache cleared).",
+  "ai_daily_summary": "Daily Verified Snapshot (2026-12-20): 4/5 govt portals online, 25 active scholarships (5 closing <45d), +2 live Open Library books & +4 DOAJ journals (old cache cleared).",
   "verified_portals_online": [
     "Study in Japan (MEXT)",
     "Erasmus+ (EU)",
@@ -16,7 +16,7 @@
   "total_scholarships": 25,
   "total_country_rules": 9,
   "total_occupations": 18,
-  "total_free_books": 24,
+  "total_free_books": 20,
   "total_research_journals": 15,
   "scholarships": [
     {
@@ -1031,32 +1031,6 @@
       "license_summary": "100% Free & Legal • Open Educational Resource (OER) / Public Domain"
     },
     {
-      "id": "live-ol-ol7938163w",
-      "title": "Advances in Computers, Volume 49 (Advances in Computers)",
-      "author_or_provider": "Marvin V. Zelkowitz (via Open Library)",
-      "category": "Computer Science & AI",
-      "format_badge": "Live Open Library • 69 Eds",
-      "language": "English",
-      "reading_url": "https://openlibrary.org/works/OL7938163W",
-      "download_url": "",
-      "direct_subjects": "Algorithms, Programming & Computing",
-      "description": "Synced live from Internet Archive's Open Library verified open catalog.",
-      "license_summary": "Verified Live Online Source • Open Library / Internet Archive"
-    },
-    {
-      "id": "live-ol-ol494717w",
-      "title": "Job scheduling strategies for parallel processing",
-      "author_or_provider": "JSSPP'99 (1999 San Juan, P.R.) (via Open Library)",
-      "category": "Computer Science & AI",
-      "format_badge": "Live Open Library • 54 Eds",
-      "language": "English",
-      "reading_url": "https://openlibrary.org/works/OL494717W",
-      "download_url": "",
-      "direct_subjects": "Algorithms, Programming & Computing",
-      "description": "Synced live from Internet Archive's Open Library verified open catalog.",
-      "license_summary": "Verified Live Online Source • Open Library / Internet Archive"
-    },
-    {
       "id": "live-ol-ol118388w",
       "title": "Flatland",
       "author_or_provider": "Edwin Abbott Abbott (via Open Library)",
@@ -1079,32 +1053,6 @@
       "reading_url": "https://openlibrary.org/works/OL8112804W",
       "download_url": "",
       "direct_subjects": "Calculus, Linear Algebra & Applied Math",
-      "description": "Synced live from Internet Archive's Open Library verified open catalog.",
-      "license_summary": "Verified Live Online Source • Open Library / Internet Archive"
-    },
-    {
-      "id": "live-ol-ol66562w",
-      "title": "Sense and Sensibility",
-      "author_or_provider": "Jane Austen (via Open Library)",
-      "category": "Medical & Health Sciences",
-      "format_badge": "Live Open Library • 2091 Eds",
-      "language": "English",
-      "reading_url": "https://openlibrary.org/works/OL66562W",
-      "download_url": "",
-      "direct_subjects": "Clinical Sciences & Anatomy",
-      "description": "Synced live from Internet Archive's Open Library verified open catalog.",
-      "license_summary": "Verified Live Online Source • Open Library / Internet Archive"
-    },
-    {
-      "id": "live-ol-ol43370w",
-      "title": "Отцы и дети",
-      "author_or_provider": "Ivan Sergeevich Turgenev (via Open Library)",
-      "category": "Medical & Health Sciences",
-      "format_badge": "Live Open Library • 208 Eds",
-      "language": "English",
-      "reading_url": "https://openlibrary.org/works/OL43370W",
-      "download_url": "",
-      "direct_subjects": "Clinical Sciences & Anatomy",
       "description": "Synced live from Internet Archive's Open Library verified open catalog.",
       "license_summary": "Verified Live Online Source • Open Library / Internet Archive"
     }
