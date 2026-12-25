@@ -1,17 +1,18 @@
 {
   "version": "2026.12",
-  "snapshot_date": "2026-12-24",
-  "expires_at": "2026-12-25",
-  "updated_at": "2026-12-24T09:46:30Z",
+  "snapshot_date": "2026-12-25",
+  "expires_at": "2026-12-26",
+  "updated_at": "2026-12-25T09:48:11Z",
   "feed_source": "MrMWSK Global Verified Knowledge Network",
   "motto": "Using Every Possibility to Serve Humanity",
   "ai_refined_today": false,
-  "ai_daily_summary": "Daily Verified Snapshot (2026-12-24): 4/5 govt portals online, 25 active scholarships (5 closing <45d), +6 live Open Library books & +4 DOAJ journals (old cache cleared).",
+  "ai_daily_summary": "Daily Verified Snapshot (2026-12-25): 5/5 govt portals online, 25 active scholarships (5 closing <45d), +6 live Open Library books & +4 DOAJ journals (old cache cleared).",
   "verified_portals_online": [
     "Study in Japan (MEXT)",
     "Erasmus+ (EU)",
     "Stipendium Hungaricum",
-    "Turkiye Burslari"
+    "Turkiye Burslari",
+    "DAAD Germany"
   ],
   "total_scholarships": 25,
   "total_country_rules": 9,
