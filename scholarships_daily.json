@@ -1,16 +1,15 @@
 {
-  "version": "2026.12",
-  "snapshot_date": "2026-12-31",
-  "expires_at": "2027-01-01",
-  "updated_at": "2026-12-31T10:05:29Z",
+  "version": "2027.01",
+  "snapshot_date": "2027-01-01",
+  "expires_at": "2027-01-02",
+  "updated_at": "2027-01-01T10:36:12Z",
   "feed_source": "MrMWSK Global Verified Knowledge Network",
   "motto": "Using Every Possibility to Serve Humanity",
   "ai_refined_today": false,
-  "ai_daily_summary": "Daily Verified Snapshot (2026-12-31): 5/5 govt portals online, 25 active scholarships (5 closing <45d), +6 live Open Library books & +4 DOAJ journals (old cache cleared).",
+  "ai_daily_summary": "Daily Verified Snapshot (2027-01-01): 4/5 govt portals online, 25 active scholarships (5 closing <45d), +6 live Open Library books & +4 DOAJ journals (old cache cleared).",
   "verified_portals_online": [
     "Study in Japan (MEXT)",
     "Erasmus+ (EU)",
-    "Stipendium Hungaricum",
     "Turkiye Burslari",
     "DAAD Germany"
   ],
@@ -413,7 +412,7 @@
       "supports_high_school": true,
       "supports_graduate": true,
       "recent_rule_changes": "Active 140-day student work rule (increased from 120 days) + Opportunity Card (Chancenkarte) points route.",
-      "last_verified_date": "2026-12"
+      "last_verified_date": "2027-01"
     },
     {
       "id": "germany-ausbildung",
@@ -431,7 +430,7 @@
       "supports_high_school": true,
       "supports_graduate": false,
       "recent_rule_changes": "Skilled Immigration Act expansion: direct international hiring for vocational students with verified German B1/B2.",
-      "last_verified_date": "2026-12"
+      "last_verified_date": "2027-01"
     },
     {
       "id": "turkiye-burslari",
@@ -449,7 +448,7 @@
       "supports_high_school": true,
       "supports_graduate": true,
       "recent_rule_changes": "Single official online portal intake cycle with streamlined interview scheduling across 100+ embassies.",
-      "last_verified_date": "2026-12"
+      "last_verified_date": "2027-01"
     },
     {
       "id": "japan-mext",
@@ -467,7 +466,7 @@
       "supports_high_school": true,
       "supports_graduate": true,
       "recent_rule_changes": "Expanded English-medium STEM master's programs and digital application procedures.",
-      "last_verified_date": "2026-12"
+      "last_verified_date": "2027-01"
     },
     {
       "id": "hungary-stipendium",
@@ -485,7 +484,7 @@
       "supports_high_school": true,
       "supports_graduate": true,
       "recent_rule_changes": "30 hours/week in-term student work allowance codified into national student visa regulations.",
-      "last_verified_date": "2026-12"
+      "last_verified_date": "2027-01"
     },
     {
       "id": "austria-public",
@@ -503,7 +502,7 @@
       "supports_high_school": true,
       "supports_graduate": true,
       "recent_rule_changes": "Simplified Red-White-Red Card fast-track for international graduates of Austrian universities.",
-      "last_verified_date": "2026-12"
+      "last_verified_date": "2027-01"
     },
     {
       "id": "uk-public-routes",
@@ -521,7 +520,7 @@
       "supports_high_school": false,
       "supports_graduate": true,
       "recent_rule_changes": "Graduate Route confirmed and maintained for international graduates with 2-year full working rights.",
-      "last_verified_date": "2026-12"
+      "last_verified_date": "2027-01"
     },
     {
       "id": "canada-public-routes",
@@ -539,7 +538,7 @@
       "supports_high_school": true,
       "supports_graduate": true,
       "recent_rule_changes": "In-term off-campus work limit set to 24 hours/week; targeted PGWP priority for high-demand fields.",
-      "last_verified_date": "2026-12"
+      "last_verified_date": "2027-01"
     },
     {
       "id": "uopeople-online",
@@ -557,7 +556,7 @@
       "supports_high_school": true,
       "supports_graduate": true,
       "recent_rule_changes": "Expanded scholarship fund for displaced learners and remote job placement partnerships.",
-      "last_verified_date": "2026-12"
+      "last_verified_date": "2027-01"
     }
   ],
   "occupations": [
